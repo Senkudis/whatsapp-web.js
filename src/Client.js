@@ -854,7 +854,7 @@ class Client extends EventEmitter {
                 const message = new Message(this, msg);
 
                 /**
-                 * Emitted when an ack event occurrs on message type.
+                 * Emitted when an ack event occurs on message type.
                  * @event Client#message_ack
                  * @param {Message} message The message that was affected
                  * @param {MessageAck} ack The new ACK value
@@ -3083,7 +3083,7 @@ class Client extends EventEmitter {
     /**
      * An object that handles the result for membership request action
      * @typedef {Object} MembershipRequestActionResult
-     * @property {string} requesterId User ID whos membership request was approved/rejected
+     * @property {string} requesterId User ID whose membership request was approved/rejected
      * @property {number|undefined} error An error code that occurred during the operation for the participant
      * @property {string} message A message with a result of membership request action
      */

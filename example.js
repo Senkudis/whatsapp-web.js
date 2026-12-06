@@ -740,7 +740,7 @@ client.on('contact_changed', async (message, oldId, newId, isContact) => {
      * @param {message.templateParams} is an array of two user's ids:
      * the old (before the change) and a new one, stored in alphabetical order.
      * @param {message.from} is a current user's id that has a chat with a user,
-     * whos phone number was changed.
+     * whose phone number was changed.
      * @param {message.to} is a user's id (after the change), the current user has a chat with.
      */
 });

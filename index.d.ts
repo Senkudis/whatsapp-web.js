@@ -499,7 +499,7 @@ declare namespace WAWebJS {
             ) => void,
         ): this;
 
-        /** Emitted when an ack event occurrs on message type */
+        /** Emitted when an ack event occurs on message type */
         on(
             event: 'message_ack',
             listener: (
@@ -510,7 +510,7 @@ declare namespace WAWebJS {
             ) => void,
         ): this;
 
-        /** Emitted when an edit event occurrs on message type */
+        /** Emitted when an edit event occurs on message type */
         on(
             event: 'message_edit',
             listener: (
@@ -2086,7 +2086,7 @@ declare namespace WAWebJS {
          */
         limit?: number;
         /**
-         * Return only messages from the bot number or vise versa. To get all messages, leave the option undefined.
+         * Return only messages from the bot number or vice versa. To get all messages, leave the option undefined.
          */
         fromMe?: boolean;
     }
@@ -2181,7 +2181,7 @@ declare namespace WAWebJS {
 
     /** An object that handles the result for membership request action */
     export interface MembershipRequestActionResult {
-        /** User ID whos membership request was approved/rejected */
+        /** User ID whose membership request was approved/rejected */
         requesterId: Array<string> | string | null;
         /** An error code that occurred during the operation for the participant */
         error?: number;
@@ -2389,7 +2389,7 @@ declare namespace WAWebJS {
         id: object;
         /** Payment currency */
         paymentCurrency: string;
-        /** Payment ammount  */
+        /** Payment amount  */
         paymentAmount1000: number;
         /** Payment receiver */
         paymentMessageReceiverJid: object;

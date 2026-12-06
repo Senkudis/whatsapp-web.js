@@ -628,7 +628,7 @@ class GroupChat extends Chat {
     /**
      * An object that handles the result for membership request action
      * @typedef {Object} MembershipRequestActionResult
-     * @property {string} requesterId User ID whos membership request was approved/rejected
+     * @property {string} requesterId User ID whose membership request was approved/rejected
      * @property {number} error An error code that occurred during the operation for the participant
      * @property {string} message A message with a result of membership request action
      */

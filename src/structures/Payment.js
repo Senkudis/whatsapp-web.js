@@ -21,7 +21,7 @@ class Payment extends Base {
         this.paymentCurrency = data.paymentCurrency;
 
         /**
-         * The payment ammount ( R$ 1.00 = 1000 )
+         * The payment amount ( R$ 1.00 = 1000 )
          * @type {number}
          */
         this.paymentAmount1000 = data.paymentAmount1000;
